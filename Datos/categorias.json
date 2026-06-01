@@ -1,0 +1,65 @@
+[
+    {
+        "cluster_id": 0,
+        "categoria": "Restaurantes Intermedio",
+        "tipo_dominante": "Restaurantes con servicio de preparación de antojitos",
+        "precio_promedio": 276.56,
+        "rating_promedio": 3.87,
+        "ocupacion_dominante": "0 a 5 personas",
+        "cantidad_restaurantes": 1503
+    },
+    {
+        "cluster_id": 1,
+        "categoria": "Cafeterías Intermedio",
+        "tipo_dominante": "Cafeterías, fuentes de sodas, neverías, refresquerías y similares",
+        "precio_promedio": 284.3,
+        "rating_promedio": 3.87,
+        "ocupacion_dominante": "11 a 30 personas",
+        "cantidad_restaurantes": 467
+    },
+    {
+        "cluster_id": 2,
+        "categoria": "Restaurantes Intermedio",
+        "tipo_dominante": "Restaurantes de autoservicio",
+        "precio_promedio": 257.1,
+        "rating_promedio": 3.21,
+        "ocupacion_dominante": "11 a 30 personas",
+        "cantidad_restaurantes": 81
+    },
+    {
+        "cluster_id": 3,
+        "categoria": "Restaurantes Intermedio",
+        "tipo_dominante": "Restaurantes que preparan otro tipo de alimentos para llevar",
+        "precio_promedio": 275.63,
+        "rating_promedio": 3.79,
+        "ocupacion_dominante": "0 a 5 personas",
+        "cantidad_restaurantes": 119
+    },
+    {
+        "cluster_id": 4,
+        "categoria": "Restaurantes Intermedio",
+        "tipo_dominante": "Restaurantes con servicio de preparación de pizzas, hamburguesas, hot dogs y pollos rostizados para llevar",
+        "precio_promedio": 271.45,
+        "rating_promedio": 3.83,
+        "ocupacion_dominante": "0 a 5 personas",
+        "cantidad_restaurantes": 143
+    },
+    {
+        "cluster_id": 5,
+        "categoria": "Restaurantes Intermedio",
+        "tipo_dominante": "Restaurantes de autoservicio",
+        "precio_promedio": 282.11,
+        "rating_promedio": 4.21,
+        "ocupacion_dominante": "11 a 30 personas",
+        "cantidad_restaurantes": 142
+    },
+    {
+        "cluster_id": 6,
+        "categoria": "Comida corrida Intermedio",
+        "tipo_dominante": "Restaurantes con servicio de preparación de alimentos a la carta o de comida corrida",
+        "precio_promedio": 262.55,
+        "rating_promedio": 3.76,
+        "ocupacion_dominante": "31 a 50 personas",
+        "cantidad_restaurantes": 266
+    }
+]
